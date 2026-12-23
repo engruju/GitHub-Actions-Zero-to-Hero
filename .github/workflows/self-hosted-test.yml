@@ -1,0 +1,17 @@
+name: Self-Hosted Runner Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: self-hosted
+
+    steps:
+      - name: Show where this job is running
+        run: |
+          echo "Hello from Ujunwa's self-hosted runner"
+          hostname
+          whoami
+          pwd
+          date
